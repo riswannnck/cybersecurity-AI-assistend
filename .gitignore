@@ -1,0 +1,17 @@
+# Environment Variables
+.env
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+aegis_audit.log
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/

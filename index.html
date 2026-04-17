@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis AI // Cybersecurity Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="terminal-container">
+        <header class="terminal-header">
+            <div class="status-indicator"></div>
+            <h1>[Aegis AI // v1.0]</h1>
+        </header>
+        <div class="chat-display" id="chatDisplay">
+            <!-- Messages will appear here -->
+        </div>
+        
+        <!-- Attachment Preview Container -->
+        <div class="preview-container" id="previewContainer" style="display: none;">
+            <img id="imagePreview" src="" alt="Attachment Preview" style="display:none;" />
+            <div id="pdfPreview" style="display:none; color: var(--text-color); font-weight: bold; border: 1px solid #30363d; padding: 10px; border-radius: 4px;">[📄 PDF Document Attached]</div>
+            <button type="button" id="removeImgBtn">✖</button>
+        </div>
+
+        <form class="input-area" id="chatForm">
+            <span class="prompt-symbol">user@aegis:~$</span>
+            
+            <!-- Hidden File Input -->
+            <input type="file" id="fileInput" accept="image/*, application/pdf" style="display: none;">
+            
+            <!-- Custom Attachment Button -->
+            <button type="button" id="attachBtn" title="Attach Image File">📎</button>
+            
+            <input type="text" id="userInput" placeholder="Enter operational command or image query..." autocomplete="off" autofocus>
+            <button type="submit" id="sendBtn">Execute</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
